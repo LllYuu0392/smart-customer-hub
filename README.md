@@ -1,4 +1,4 @@
-# 🧠 MiMo Knowledge Hub
+# 🧠 Smart Customer Hub
 
 多 Agent 协作的餐饮私域智能运营系统 —— 知识库驱动，从顾客咨询到复购营销全链路自动化。
 
@@ -95,8 +95,8 @@ mimo-knowledge-hub/
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/LllYuu0392/mimo-knowledge-hub.git
-cd mimo-knowledge-hub
+git clone https://github.com/LllYuu0392/smart-customer-hub.git
+cd smart-customer-hub
 
 # 2. 安装依赖
 pip install chromadb openai python-dotenv requests
